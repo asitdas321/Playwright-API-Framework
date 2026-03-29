@@ -1,0 +1,21 @@
+{
+  "name": "api-automation-framework",
+  "version": "1.0.0",
+  "description": "Playwright API Automation Framework with Allure and HTML Reporting",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:dev": "ENV=dev npx playwright test",
+    "test:preview": "ENV=preview npx playwright test",
+    "test:prod": "ENV=prod npx playwright test",
+    "test:service1": "npx playwright test tests/service1.spec.js",
+    "test:service2": "npx playwright test tests/service2.spec.js",
+    "report:html": "npx playwright show-report reports/html-report",
+    "report:allure": "npx allure serve reports/allure-results"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "allure-playwright": "^3.5.0",
+    "dotenv": "^16.6.1"
+  }
+}
